@@ -100,7 +100,7 @@ Proyek ini dikembangkan dalam rangka memenuhi Evaluasi Tengah Semester Mata Kuli
 | :--- | :--- | :--- |
 | **24343090** | Fauzan Azhima Joendi | Project Lead / Developer |
 | **24343072** | M. Afif Yusuf Anugrerah | Core Logic & Service Developer |
-| **24343072** | Siti Nurhaliza | UI/UX & Analytics Specialist |
+| **24343025** | Siti Nurhaliza | UI/UX & Analytics Specialist |
 | **24343028** | Zafitra Ramadhan | QA, Testing & Documentation |
 
 ---
